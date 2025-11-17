@@ -1,1 +1,470 @@
+# Semantic Keyword Research: ΤΗΛΕΦΩΝΑ (Phones)
+## Information Architecture for Technology Marketplace
 
+---
+
+## PILLAR 1: ΚΙΝΗΤΑ ΤΗΛΕΦΩΝΑ (Mobile Phones)
+
+### Sub-Pillar 1.1: Smartphones
+| Cluster | Intent |
+|---------|--------|
+| iPhone | Transactional - Brand Purchase |
+| Android Smartphones | Transactional - Platform Purchase |
+| Samsung Galaxy | Transactional - Brand Purchase |
+| Xiaomi | Transactional - Brand Purchase |
+| Huawei | Transactional - Brand Purchase |
+| OnePlus | Transactional - Brand Purchase |
+| Google Pixel | Transactional - Brand Purchase |
+| Oppo | Transactional - Brand Purchase |
+| Vivo | Transactional - Brand Purchase |
+| Realme | Transactional - Brand Purchase |
+| Sony Xperia | Transactional - Brand Purchase |
+| Motorola | Transactional - Brand Purchase |
+| Nokia Smartphones | Transactional - Brand Purchase |
+| Honor | Transactional - Brand Purchase |
+| Asus ROG Phone | Transactional - Gaming Niche |
+| Nothing Phone | Transactional - Brand Purchase |
+
+### Sub-Pillar 1.2: Feature Phones (Απλά Κινητά)
+| Cluster | Intent |
+|---------|--------|
+| Κλασικά Κινητά | Transactional - Basic Phone Purchase |
+| Κινητά για Ηλικιωμένους | Transactional - Senior-Friendly |
+| Κινητά με Πλήκτρα | Transactional - Button Phones |
+| Ανθεκτικά Κινητά (Rugged) | Transactional - Durability Focus |
+| Nokia Classic | Transactional - Nostalgia/Reliability |
+| Δευτερεύοντα Τηλέφωνα | Transactional - Secondary Device |
+
+### Sub-Pillar 1.3: Κατά Τιμή (By Price Range)
+| Cluster | Intent |
+|---------|--------|
+| Φθηνά Κινητά (Budget) | Transactional - Price-Conscious |
+| Κινητά Μέσης Τιμής (Mid-Range) | Transactional - Value Seekers |
+| Premium Smartphones | Transactional - Luxury/Performance |
+| Flagship Phones | Transactional - Latest Technology |
+| Κινητά κάτω από 200€ | Transactional - Specific Budget |
+| Κινητά κάτω από 500€ | Transactional - Specific Budget |
+| Κινητά άνω των 1000€ | Transactional - Premium Segment |
+
+### Sub-Pillar 1.4: Κατά Χαρακτηριστικά (By Features)
+| Cluster | Intent |
+|---------|--------|
+| 5G Smartphones | Transactional - Connectivity Feature |
+| Κινητά με Καλή Κάμερα | Transactional - Photography Focus |
+| Κινητά με Μεγάλη Μπαταρία | Transactional - Battery Life Priority |
+| Gaming Smartphones | Transactional - Gaming Performance |
+| Κινητά με Μεγάλη Οθόνη | Transactional - Display Size |
+| Compact Smartphones | Transactional - Portability |
+| Αδιάβροχα Κινητά | Transactional - Water Resistance |
+| Κινητά Dual SIM | Transactional - Dual SIM Feature |
+| Κινητά με Expandable Storage | Transactional - Storage Flexibility |
+| Foldable Phones | Transactional - Innovation/Form Factor |
+| Κινητά με Stylus | Transactional - Note-Taking Feature |
+| Κινητά με Γρήγορη Φόρτιση | Transactional - Fast Charging |
+| Ασύρματη Φόρτιση | Transactional - Wireless Charging |
+
+### Sub-Pillar 1.5: Κατά Λειτουργικό Σύστημα (By OS)
+| Cluster | Intent |
+|---------|--------|
+| iOS Devices | Transactional - Apple Ecosystem |
+| Android Phones | Transactional - Open Platform |
+| Stock Android | Transactional - Pure Experience |
+| Custom ROM Compatible | Informational - Tech Enthusiasts |
+
+### Sub-Pillar 1.6: Κατά Κατάσταση (By Condition)
+| Cluster | Intent |
+|---------|--------|
+| Νέα Κινητά | Transactional - New Purchase |
+| Ανακατασκευασμένα (Refurbished) | Transactional - Value Purchase |
+| Μεταχειρισμένα Κινητά | Transactional - Second-Hand |
+| Demo Units | Transactional - Display Models |
+
+---
+
+## PILLAR 2: ΣΤΑΘΕΡΑ ΤΗΛΕΦΩΝΑ (Landline Phones)
+
+### Sub-Pillar 2.1: Ενσύρματα Τηλέφωνα (Corded Phones)
+| Cluster | Intent |
+|---------|--------|
+| Κλασικά Ενσύρματα | Transactional - Traditional Phone |
+| Τηλέφωνα Γραφείου | Transactional - Office Use |
+| Επιτραπέζια Τηλέφωνα | Transactional - Desktop Phones |
+| Τηλέφωνα με Οθόνη | Transactional - Display Feature |
+| Τηλέφωνα με Caller ID | Transactional - ID Display |
+
+### Sub-Pillar 2.2: Ασύρματα Τηλέφωνα (Cordless Phones)
+| Cluster | Intent |
+|---------|--------|
+| DECT Phones | Transactional - Digital Standard |
+| Ασύρματα με Βάση | Transactional - Base Station |
+| Multi-Handset Systems | Transactional - Multiple Units |
+| Ασύρματα με Αυτόματο Τηλεφωνητή | Transactional - Answering Machine |
+| Long-Range Cordless | Transactional - Extended Range |
+| Ασύρματα με Bluetooth | Transactional - Bluetooth Feature |
+
+### Sub-Pillar 2.3: Επαγγελματικά Τηλεφωνικά Συστήματα (Business Phone Systems)
+| Cluster | Intent |
+|---------|--------|
+| IP Phones | Transactional - VoIP Technology |
+| Conference Phones | Transactional - Meeting Rooms |
+| Multi-Line Phones | Transactional - Business Lines |
+| Receptionist Phones | Transactional - Front Desk |
+| PBX Compatible Phones | Transactional - System Integration |
+| VoIP Adapters | Transactional - Internet Telephony |
+
+### Sub-Pillar 2.4: Ειδικά Σταθερά Τηλέφωνα (Specialized Landline)
+| Cluster | Intent |
+|---------|--------|
+| Τηλέφωνα για Κωφούς/Βαρήκοοι | Transactional - Hearing Impaired |
+| Τηλέφωνα με Μεγάλα Πλήκτρα | Transactional - Large Buttons |
+| Τηλέφωνα Ασφαλείας | Transactional - Emergency Use |
+| Intercom Systems | Transactional - Internal Communication |
+| Video Door Phones | Transactional - Security Feature |
+
+---
+
+## PILLAR 3: ΑΞΕΣΟΥΑΡ ΤΗΛΕΦΩΝΩΝ (Phone Accessories)
+
+### Sub-Pillar 3.1: Προστασία & Θήκες (Protection & Cases)
+| Cluster | Intent |
+|---------|--------|
+| Θήκες Κινητών | Transactional - Phone Protection |
+| Προστατευτικά Οθόνης | Transactional - Screen Protection |
+| Tempered Glass | Transactional - Glass Protector |
+| Θήκες Σιλικόνης | Transactional - Silicone Cases |
+| Leather Cases | Transactional - Premium Cases |
+| Rugged Cases | Transactional - Heavy-Duty Protection |
+| Clear Cases | Transactional - Transparent Protection |
+| Wallet Cases | Transactional - Card Storage |
+| Pop Sockets | Transactional - Grip Accessory |
+
+### Sub-Pillar 3.2: Φόρτιση (Charging)
+| Cluster | Intent |
+|---------|--------|
+| Φορτιστές Τοίχου | Transactional - Wall Chargers |
+| Καλώδια Φόρτισης | Transactional - Charging Cables |
+| USB-C Cables | Transactional - USB-C Standard |
+| Lightning Cables | Transactional - Apple Standard |
+| Ασύρματοι Φορτιστές | Transactional - Wireless Charging |
+| Power Banks | Transactional - Portable Battery |
+| Φορτιστές Αυτοκινήτου | Transactional - Car Chargers |
+| Fast Chargers | Transactional - Quick Charging |
+| Multi-Port Chargers | Transactional - Multiple Devices |
+
+### Sub-Pillar 3.3: Ήχος (Audio)
+| Cluster | Intent |
+|---------|--------|
+| Ακουστικά | Transactional - Headphones |
+| True Wireless Earbuds | Transactional - TWS Earphones |
+| Wired Earphones | Transactional - Corded Audio |
+| Bluetooth Headsets | Transactional - Wireless Audio |
+| Hands-Free Kits | Transactional - Car Audio |
+| Adapters 3.5mm | Transactional - Audio Jack Adapter |
+
+### Sub-Pillar 3.4: Βάσεις & Στηρίγματα (Mounts & Stands)
+| Cluster | Intent |
+|---------|--------|
+| Βάσεις Αυτοκινήτου | Transactional - Car Mounts |
+| Στηρίγματα Γραφείου | Transactional - Desk Stands |
+| Ring Lights με Βάση | Transactional - Content Creation |
+| Tripods για Κινητά | Transactional - Photography |
+| Μαγνητικές Βάσεις | Transactional - Magnetic Mounts |
+| Dashboard Mounts | Transactional - Car Dashboard |
+
+### Sub-Pillar 3.5: Αποθηκευτικός Χώρος (Storage)
+| Cluster | Intent |
+|---------|--------|
+| Κάρτες Μνήμης MicroSD | Transactional - Storage Expansion |
+| USB OTG | Transactional - External Storage |
+| Cloud Storage Solutions | Informational - Digital Storage |
+
+### Sub-Pillar 3.6: Άλλα Αξεσουάρ (Other Accessories)
+| Cluster | Intent |
+|---------|--------|
+| SIM Card Adapters | Transactional - SIM Tools |
+| Selfie Sticks | Transactional - Photography Aid |
+| Phone Lenses | Transactional - Camera Enhancement |
+| Stylus Pens | Transactional - Input Device |
+| Phone Straps | Transactional - Carrying Aid |
+| Cleaning Kits | Transactional - Maintenance |
+| Anti-Spy Screen Protectors | Transactional - Privacy |
+| Phone Sanitizers | Transactional - Hygiene |
+
+---
+
+## PILLAR 4: ΑΝΤΑΛΛΑΚΤΙΚΑ & ΕΠΙΣΚΕΥΕΣ (Parts & Repairs)
+
+### Sub-Pillar 4.1: Ανταλλακτικά (Replacement Parts)
+| Cluster | Intent |
+|---------|--------|
+| Οθόνες Κινητών | Transactional - Screen Replacement |
+| Μπαταρίες | Transactional - Battery Replacement |
+| Πίσω Καπάκι | Transactional - Back Cover |
+| Κάμερες | Transactional - Camera Module |
+| Charging Ports | Transactional - Port Repair |
+| Speakers | Transactional - Audio Repair |
+| Flex Cables | Transactional - Internal Parts |
+
+### Sub-Pillar 4.2: Υπηρεσίες Επισκευής (Repair Services)
+| Cluster | Intent |
+|---------|--------|
+| Επισκευή Οθόνης | Service - Screen Repair |
+| Αντικατάσταση Μπαταρίας | Service - Battery Replacement |
+| Επισκευή Water Damage | Service - Water Repair |
+| Software Repair | Service - Software Issues |
+| Unlock Services | Service - Phone Unlocking |
+| Data Recovery | Service - Data Retrieval |
+
+### Sub-Pillar 4.3: Εργαλεία Επισκευής (Repair Tools)
+| Cluster | Intent |
+|---------|--------|
+| Toolkit για Κινητά | Transactional - Repair Kit |
+| Opening Tools | Transactional - Disassembly |
+| Heat Guns | Transactional - Screen Removal |
+| Adhesives | Transactional - Bonding Material |
+
+---
+
+## PILLAR 5: ΥΠΗΡΕΣΙΕΣ & ΣΥΝΔΡΟΜΕΣ (Services & Subscriptions)
+
+### Sub-Pillar 5.1: Κινητή Τηλεφωνία (Mobile Services)
+| Cluster | Intent |
+|---------|--------|
+| Προπληρωμένα Πακέτα | Informational - Prepaid Plans |
+| Συμβόλαια | Informational - Contracts |
+| Κάρτες SIM | Transactional - SIM Cards |
+| eSIM | Informational - Digital SIM |
+| Data Plans | Informational - Internet Plans |
+| Roaming Packages | Informational - Travel Plans |
+
+### Sub-Pillar 5.2: Σταθερή Τηλεφωνία (Landline Services)
+| Cluster | Intent |
+|---------|--------|
+| Σταθερό Οικίας | Informational - Home Phone Service |
+| Επαγγελματικές Γραμμές | Informational - Business Lines |
+| VoIP Services | Informational - Internet Telephony |
+| Virtual Numbers | Informational - Cloud Numbers |
+
+### Sub-Pillar 5.3: Ασφάλειες & Εγγυήσεις (Insurance & Warranties)
+| Cluster | Intent |
+|---------|--------|
+| Ασφάλιση Κινητού | Service - Phone Insurance |
+| Εκτεταμένη Εγγύηση | Service - Extended Warranty |
+| Screen Protection Plan | Service - Screen Insurance |
+| Theft Protection | Service - Theft Coverage |
+
+---
+
+## PILLAR 6: SMART & ΣΥΝΔΕΔΕΜΕΝΕΣ ΣΥΣΚΕΥΕΣ (Smart & Connected Devices)
+
+### Sub-Pillar 6.1: Smartwatches & Wearables
+| Cluster | Intent |
+|---------|--------|
+| Smartwatches | Transactional - Smart Watches |
+| Apple Watch | Transactional - Apple Brand |
+| Samsung Galaxy Watch | Transactional - Samsung Brand |
+| Fitness Trackers | Transactional - Activity Tracking |
+| Smart Bands | Transactional - Basic Wearables |
+
+### Sub-Pillar 6.2: Tablet Devices
+| Cluster | Intent |
+|---------|--------|
+| Tablets | Transactional - Tablet Purchase |
+| iPad | Transactional - Apple Tablets |
+| Android Tablets | Transactional - Android Platform |
+| Tablet Accessories | Transactional - Tablet Add-ons |
+
+---
+
+## PILLAR 7: ΕΙΔΙΚΕΣ ΚΑΤΗΓΟΡΙΕΣ ΧΡΗΣΤΩΝ (Special User Categories)
+
+### Sub-Pillar 7.1: Κατά Ηλικία (By Age)
+| Cluster | Intent |
+|---------|--------|
+| Κινητά για Παιδιά | Transactional - Kids' Phones |
+| Κινητά για Εφήβους | Transactional - Teen Phones |
+| Κινητά για Ηλικιωμένους | Transactional - Senior Phones |
+| Parental Control Phones | Transactional - Monitored Devices |
+
+### Sub-Pillar 7.2: Κατά Επάγγελμα (By Profession)
+| Cluster | Intent |
+|---------|--------|
+| Business Phones | Transactional - Professional Use |
+| Construction Phones | Transactional - Rugged Industry |
+| Photography Phones | Transactional - Content Creators |
+| Developer Phones | Transactional - Tech Professionals |
+
+### Sub-Pillar 7.3: Κατά Χρήση (By Use Case)
+| Cluster | Intent |
+|---------|--------|
+| Gaming Phones | Transactional - Gaming Focus |
+| Camera Phones | Transactional - Photography |
+| Social Media Phones | Transactional - Content Creation |
+| Entertainment Phones | Transactional - Media Consumption |
+| Work Phones | Transactional - Productivity |
+| Travel Phones | Transactional - Portability |
+
+---
+
+## PILLAR 8: ΤΕΧΝΙΚΕΣ ΠΡΟΔΙΑΓΡΑΦΕΣ (Technical Specifications)
+
+### Sub-Pillar 8.1: Επεξεργαστής (Processor)
+| Cluster | Intent |
+|---------|--------|
+| Snapdragon Processors | Informational - Qualcomm Chips |
+| MediaTek Processors | Informational - MediaTek Chips |
+| Apple A-Series | Informational - Apple Silicon |
+| Exynos Processors | Informational - Samsung Chips |
+| Tensor Chip | Informational - Google Silicon |
+
+### Sub-Pillar 8.2: Μνήμη (Memory)
+| Cluster | Intent |
+|---------|--------|
+| 4GB RAM | Transactional - Memory Spec |
+| 6GB RAM | Transactional - Memory Spec |
+| 8GB RAM | Transactional - Memory Spec |
+| 12GB+ RAM | Transactional - High Memory |
+| 64GB Storage | Transactional - Storage Capacity |
+| 128GB Storage | Transactional - Storage Capacity |
+| 256GB Storage | Transactional - Storage Capacity |
+| 512GB+ Storage | Transactional - Large Storage |
+
+### Sub-Pillar 8.3: Οθόνη (Display)
+| Cluster | Intent |
+|---------|--------|
+| AMOLED Screens | Transactional - Display Tech |
+| LCD Screens | Transactional - Display Tech |
+| 120Hz Refresh Rate | Transactional - High Refresh |
+| HDR Display | Transactional - HDR Support |
+| Full HD+ | Transactional - Resolution |
+| Quad HD+ | Transactional - High Resolution |
+
+### Sub-Pillar 8.4: Κάμερα (Camera)
+| Cluster | Intent |
+|---------|--------|
+| 48MP Camera | Transactional - Megapixel Spec |
+| 64MP Camera | Transactional - Megapixel Spec |
+| 108MP Camera | Transactional - High Megapixel |
+| Triple Camera | Transactional - Multi-Lens |
+| Quad Camera | Transactional - Four Lenses |
+| Periscope Zoom | Transactional - Optical Zoom |
+| Night Mode Camera | Transactional - Low Light |
+| 4K Video Recording | Transactional - Video Quality |
+| 8K Video Recording | Transactional - Ultra HD Video |
+
+### Sub-Pillar 8.5: Μπαταρία (Battery)
+| Cluster | Intent |
+|---------|--------|
+| 4000mAh Battery | Transactional - Battery Size |
+| 5000mAh Battery | Transactional - Large Battery |
+| 6000mAh+ Battery | Transactional - Extra Large |
+| 30W Fast Charging | Transactional - Charging Speed |
+| 65W Fast Charging | Transactional - Ultra Fast |
+| 100W+ Fast Charging | Transactional - Super Fast |
+
+---
+
+## PILLAR 9: ΣΥΓΚΡΙΣΗ & ΑΓΟΡΑ (Comparison & Purchase)
+
+### Sub-Pillar 9.1: Συγκριτικές Αναζητήσεις (Comparison Queries)
+| Cluster | Intent |
+|---------|--------|
+| iPhone vs Samsung | Informational - Brand Comparison |
+| Android vs iOS | Informational - OS Comparison |
+| Best Camera Phone | Informational - Feature Research |
+| Best Battery Life | Informational - Feature Research |
+| Best Gaming Phone | Informational - Use Case Research |
+| Best Budget Phone | Informational - Value Research |
+| Phone Reviews | Informational - Research |
+| Phone Comparisons | Informational - Side-by-Side |
+
+### Sub-Pillar 9.2: Αγοραστικές Αναζητήσεις (Purchase Queries)
+| Cluster | Intent |
+|---------|--------|
+| Προσφορές Κινητών | Transactional - Deals |
+| Εκπτώσεις | Transactional - Discounts |
+| Black Friday Phones | Transactional - Seasonal Sale |
+| Trade-In Program | Transactional - Exchange |
+| Δόσεις | Transactional - Installments |
+| Δωρεάν Μεταφορικά | Transactional - Free Shipping |
+| Νέες Κυκλοφορίες | Informational - New Releases |
+| Coming Soon | Informational - Upcoming |
+
+### Sub-Pillar 9.3: Τοπικές Αναζητήσεις (Local Queries)
+| Cluster | Intent |
+|---------|--------|
+| Κοντά μου | Navigational - Location-Based |
+| Καταστήματα Κινητών | Navigational - Store Locator |
+| Επισκευή Κοντά μου | Navigational - Repair Shops |
+| Σημεία Εξυπηρέτησης | Navigational - Service Centers |
+
+---
+
+## INTENT CLASSIFICATION SUMMARY
+
+### **Transactional Intent** (Ready to Purchase)
+- Product-specific searches
+- Brand names
+- Feature specifications with purchase intent
+- Price range searches
+- Accessory purchases
+- "Buy," "purchase," "shop" keywords
+
+### **Informational Intent** (Research Phase)
+- Comparison queries
+- "Best" keywords
+- Reviews
+- Feature explanations
+- Technical specifications
+- "What is," "how to" queries
+
+### **Navigational Intent** (Finding Specific Page/Brand)
+- Brand searches
+- Store locator
+- Service center searches
+- "Near me" queries
+- Specific model numbers
+
+### **Commercial Investigation Intent** (Pre-Purchase Research)
+- Product comparisons
+- "Top 10" lists
+- "Alternatives to"
+- Price comparisons
+- User reviews
+- Expert opinions
+
+---
+
+## IMPLEMENTATION RECOMMENDATIONS FOR IA
+
+### **Primary Navigation Structure:**
+1. **Κινητά Τηλέφωνα** (Mobile Phones) - Most traffic
+2. **Σταθερά Τηλέφωνα** (Landline Phones) - Secondary
+3. **Αξεσουάρ** (Accessories) - High conversion
+4. **Ανταλλακτικά & Επισκευές** (Parts & Repairs) - Service
+5. **Προσφορές** (Deals) - Promotional
+
+### **Filtering Options:**
+- Brand (Μάρκα)
+- Price Range (Τιμή)
+- Operating System (Λειτουργικό)
+- Screen Size (Μέγεθος Οθόνης)
+- Camera Quality (Κάμερα)
+- Battery Life (Μπαταρία)
+- Storage (Χωρητικότητα)
+- RAM (Μνήμη)
+- 5G Support (5G)
+- Condition (Κατάσταση)
+
+### **Tablet-Friendly Layout:**
+- Use card-based design
+- Implement horizontal scrolling for sub-categories
+- Sticky filters sidebar
+- Quick comparison feature
+- High-quality product images
+- Clear CTA buttons
+
+---
+
+**Document prepared for tablet display optimization**
+**Recommended viewing: Landscape orientation for best column visibility**
